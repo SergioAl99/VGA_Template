@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  title:        "Sistema Solar Hibrido VGA"      # Project title
+  author:       "Sergio"      # Your name
+  discord:      "Canchexdxd"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "Animated VGA demo of a hybrid solar system with solar, battery and grid power flows"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
